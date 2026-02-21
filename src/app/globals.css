@@ -35,6 +35,86 @@ a {
   text-decoration: none;
 }
 
+.cart-page-container {
+  padding: 2rem 5%;
+  width:800px;
+}
+
+.cart-container, .cart-empty {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 800px;
+}
+
+.cart-empty {
+  text-align: center;
+}
+
+.cart-empty button {
+  background-color: #DC5F00;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: flex-start;
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+  gap: 1rem;
+}
+
+.cart-item img {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.cart-item-details {
+  flex-grow: 1;
+}
+
+.cart-item-details input {
+  width: 60px;
+  margin-right: 0.5rem;
+  padding: 0.25rem;
+}
+
+.cart-item-details button {
+  background-color: #DC5F00;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+
+.cart-total {
+  text-align: right;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.back-button {
+  background-color: #DC5F00;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
